@@ -26,7 +26,13 @@ No external dataset is needed: four scripts generate the signals they use, and `
 
 ## The data set of SQAT v1.x
 
-The nine files `1Bark_tone_prominence_XXdB_fc_1khz_44khz_64bit.wav` of the data set of SQAT v1.x (Zenodo, [doi:10.5281/zenodo.7933206](https://doi.org/10.5281/zenodo.7933206)) stay as published so that the v1.x record remains reproducible, and the script above no longer reads them. Measured on the files: 5 s at 44.1 kHz, one tone of 82.0 dB SPL at 1 kHz, and noise one Bark wide centred on the tone, whose level inside the critical band is 111 dB minus the label of the file, in steps of 10 dB. The signal to noise ratio inside the critical band, which is the abscissa of Fig. 1(a) of [2], is therefore the label minus 29 to 31 dB, and below the label of 30 dB the tone sits under the noise, so the total level of the file equals the level of the noise. Two further differences with [2]: the reference describes tones in broadband noise, and the files hold noise one critical band wide, which weighs differently in the loudness term of the model; and the comparison published with v1.x plotted the label on the axis where [2] has the signal to noise ratio.
+The SQAT v1.x comparison used the nine files `1Bark_tone_prominence_XXdB_fc_1khz_44khz_64bit.wav` (Zenodo, [doi:10.5281/zenodo.7933206](https://doi.org/10.5281/zenodo.7933206)), which do not match the test condition of [2]:
+
+1. **Tone level:** 82 dB SPL instead of 85 dB SPL.
+2. **Type of noise:** in [2] the noise is broadband; the critical band around the tone is only where the SNR is *measured*. The v1.x files contain noise *only* inside that band. Since the model scales tonality by the share of total loudness coming from the tone, this makes the v1.x signals more tonal than those of [2] at the same SNR.
+3. **Label vs. SNR:** the "XX dB" in the file name is not the SNR. The actual SNR is about 30 dB lower (e.g. the file labelled 30 dB has an SNR of about 1 dB), yet the v1.x figure plotted the label on the SNR axis.
+
+The v1.x comparison was therefore not like-for-like. Since September 2026, `validation_signal_to_noise_ratio.m` generates its own signals following [2]: an 85 dB SPL tone at 1 kHz in white noise ([2] specifies only "broadband"). The v1.x files are kept unchanged on Zenodo so that the v1.x record remains reproducible.
 
 ## The extraction of components and the level excess, against an independent implementation
 
