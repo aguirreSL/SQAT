@@ -219,6 +219,8 @@ We would be very happy to know that you find SQAT useful and have used it in you
 
 ## Journal articles
 
+> Yupa-Villanueva, R. M., Merino-Martínez, R., Morin, A., & Snellen, M. (2026). Beamforming-based experimental methodology for drone noise characterization and sound quality assessment. Journal of Sound and Vibration, 120261. DOI: [10.1016/j.jsv.2026.120261](https://doi.org/10.1016/j.jsv.2026.120261)
+
 > Arafat, M., Ishak, I. A., Maruai, N. M., Sakri, F. M., Ismail, M. M., & Ali, M. S. M. (2026). Acoustic perception of bio-inspired unmanned aerial vehicle propellers. Physics of Fluids, 38(7), 078114. DOI: [10.1063/5.0338213](https://doi.org/10.1063/5.0338213)
 
 > Jeong, S., & Ko, J. (2026). Uncertainty quantification and sensitivity analysis of aircraft noise under probabilistic atmospheric conditions. Aerospace Science and Technology, 178, 113111. DOI: [10.1016/j.ast.2026.113111](https://doi.org/10.1016/j.ast.2026.113111)
@@ -235,13 +237,15 @@ We would be very happy to know that you find SQAT useful and have used it in you
 
 ## Conference publications
 
+> Yupa-Villanueva, R. M., Merino-Martínez, R., Morin, A., & Snellen, M. (2026). Sound Quality Directivity Characterization of a Hovering Drone Using Microphone Array Measurements. Proceedings of the 32nd AIAA/CEAS Aeroacoustics Conference. DOI: [10.2514/6.2026-3462](https://doi.org/10.2514/6.2026-3462)
+
 > Fontaine, K., & Rafaely, B. (2026). Annoyance-based beamforming using perceptual covariance weighting. 12th Convention of the European Acoustics Association (Forum Acusticum), 8-12 September 2026, Graz, Austria. [(link)](https://dael.euracoustics.org/confs/fa2026/data/articles/000892.pdf)
 
 > Shin, S., Jo, Y., & Kim, J.-K. (2026). Blade Number Effects in sUAS Rotor Noise Assessed Using Psychoacoustic Metrics and an Online Listening Test. Quiet Drones 2026 conference. DOI: [10.17866/rd.salford.34789818](https://doi.org/10.17866/rd.salford.34789818)
 
 > Wanatowicz, J. A., & Merino-Martínez, R. (2026). Preliminary assessment of active noise cancelling techniques for drone acoustic emissions. Quiet Drones 2026 conference. [(link)](https://www.researchgate.net/publication/415138001_Preliminary_assessment_of_active_noise_cancelling_techniques_for_drone_acoustic_emissions)
 
-> Bensignor, I. S., Merino-Martínez, R., & Lima Pereira, L. T. (2026). Psychoacoustic assessment of small-scale propeller noise generation mechanisms. Quiet Drones 2026 conference. [(link)](https://www.researchgate.net/publication/415149816_Psychoacoustic_Assessment_of_Small-Scale_Propeller_Noise_Generation_Mechanisms_Session_Experimental_Aeroacoustic_Measurements_-Laboratory)
+> Bensignor, I. S., Merino-Martínez, R., & Lima Pereira, L. T. (2026). Psychoacoustic assessment of small-scale propeller noise generation mechanisms. Quiet Drones 2026 conference. DOI: [10.17866/rd.salford.34892976](https://doi.org/10.17866/rd.salford.34892976)
 
 > Yupa-Villanueva, R. M., & Merino-Martínez, R. (2026). Influence of propeller designs on the aerodynamic and psychoacoustic characteristics of a quadcopter drone. Quiet Drones 2026 conference. [(link)](https://www.researchgate.net/publication/415137998_Influence_of_Propeller_Designs_on_the_Aerodynamic_and_Psychoacoustic_Characteristics_of_a_Quadcopter_Drone)
 
@@ -377,6 +381,8 @@ We would be very happy to know that you find SQAT useful and have used it in you
 <details>
 <summary><b>Thesis</b></summary>
 <br>
+
+> Zhang, Z. (2026). Towards Aeroacoustic Modelling for Multi-rotor Drones. Doctoral thesis, The Hong Kong University of Science and Technology. DOI: [10.14711/thesis-hdl174912](https://doi.org/10.14711/thesis-hdl174912)
 
 > Schade, S. (2025). Design of low-noise fan engines for urban air mobility and sound quality analysis using virtual flyovers. Doctoral thesis, Technische Universität Berlin. DOI: [10.14279/depositonce-24074](https://doi.org/10.14279/depositonce-24074)
 
